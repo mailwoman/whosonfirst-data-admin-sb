@@ -9,7 +9,20 @@
     "geom:bbox":"159.94549,-9.44666,159.94549,-9.44666",
     "geom:latitude":-9.44666,
     "geom:longitude":159.94549,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"0601",
+    "gn:asciiname":"Tandai",
+    "gn:country_code":"SB",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13527002,
+    "gn:latitude":-9.44666,
+    "gn:longitude":159.94549,
+    "gn:modification_date":"2025-10-01",
+    "gn:name":"Tandai",
     "gn:population":24592,
+    "gn:timezone":"Pacific/Guadalcanal",
     "iso:country":"SB",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85677089 (Guadalcanal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13527002: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13527002"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895056543,
-    "wof:lastmodified":1795735249,
+    "wof:lastmodified":1795933104,
     "wof:name":"Tandai",
     "wof:parent_id":85677089,
     "wof:placetype":"locality",
