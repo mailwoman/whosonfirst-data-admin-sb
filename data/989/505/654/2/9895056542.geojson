@@ -9,7 +9,20 @@
     "geom:bbox":"160.05329,-9.42497,160.05329,-9.42497",
     "geom:latitude":-9.42497,
     "geom:longitude":160.05329,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"0620",
+    "gn:asciiname":"Malango",
+    "gn:country_code":"SB",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13527001,
+    "gn:latitude":-9.42497,
+    "gn:longitude":160.05329,
+    "gn:modification_date":"2025-10-01",
+    "gn:name":"Malango",
     "gn:population":15560,
+    "gn:timezone":"Pacific/Guadalcanal",
     "iso:country":"SB",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85677089 (Guadalcanal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13527001: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13527001"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895056542,
-    "wof:lastmodified":1795735249,
+    "wof:lastmodified":1795933104,
     "wof:name":"Malango",
     "wof:parent_id":85677089,
     "wof:placetype":"locality",

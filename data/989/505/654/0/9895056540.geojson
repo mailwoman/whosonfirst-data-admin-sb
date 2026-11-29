@@ -9,6 +9,19 @@
     "geom:bbox":"157.12904,-8.1137,157.12904,-8.1137",
     "geom:latitude":-8.1137,
     "geom:longitude":157.12904,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"0212",
+    "gn:asciiname":"Ringgi Cove",
+    "gn:country_code":"SB",
+    "gn:dem":22,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669525,
+    "gn:latitude":-8.1137,
+    "gn:longitude":157.12904,
+    "gn:modification_date":"2025-10-02",
+    "gn:name":"Ringgi Cove",
+    "gn:timezone":"Pacific/Guadalcanal",
     "iso:country":"SB",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85677103 (Western), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669525"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895056540,
-    "wof:lastmodified":1795735249,
+    "wof:lastmodified":1795933104,
     "wof:name":"Ringgi Cove",
     "wof:parent_id":85677103,
     "wof:placetype":"locality",

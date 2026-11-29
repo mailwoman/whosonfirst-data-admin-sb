@@ -9,6 +9,19 @@
     "geom:bbox":"166.90006,-11.64987,166.90006,-11.64987",
     "geom:latitude":-11.64987,
     "geom:longitude":166.90006,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"0915",
+    "gn:asciiname":"Banie",
+    "gn:country_code":"SB",
+    "gn:dem":208,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11874061,
+    "gn:latitude":-11.64987,
+    "gn:longitude":166.90006,
+    "gn:modification_date":"2025-10-02",
+    "gn:name":"Banie",
+    "gn:timezone":"Pacific/Guadalcanal",
     "iso:country":"SB",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85677099 (Temotu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11874061: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11874061"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895056541,
-    "wof:lastmodified":1795735249,
+    "wof:lastmodified":1795933104,
     "wof:name":"Banie",
     "wof:parent_id":85677099,
     "wof:placetype":"locality",
